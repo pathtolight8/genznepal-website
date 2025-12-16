@@ -28,7 +28,7 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-white flex flex-col font-sans">
       <Header onNavigate={handleNavigation} />
-      
+
       <main className="flex-grow">
         {currentPage === 'home' ? (
           <>

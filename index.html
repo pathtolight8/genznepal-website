@@ -4,8 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GENZNEPAL | Official Website</title>
-    <meta name="description" content="The official website for GENZNEPAL memecoin on Solana. Simple, secure, and direct." />
+    <meta name="description" content="The official website for GENZNEPAL memecoin on Solana. Simple, secure, and direct. Join the movement today." />
+    <meta name="theme-color" content="#8B0000">
     <link rel="icon" type="image/jpeg" href="https://i.imgur.com/icUP6Nx.jpeg" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GENZNEPAL | Official Website">
+    <meta property="og:description" content="The official website for GENZNEPAL memecoin on Solana. Simple, secure, and direct.">
+    <meta property="og:image" content="https://i.imgur.com/icUP6Nx.jpeg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="GENZNEPAL | Official Website">
+    <meta property="twitter:description" content="The official website for GENZNEPAL memecoin on Solana. Simple, secure, and direct.">
+    <meta property="twitter:image" content="https://i.imgur.com/icUP6Nx.jpeg">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <script>
@@ -26,6 +40,7 @@
             animation: {
               'fade-in': 'fadeIn 0.6s ease-out forwards',
               'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'fade-in-down': 'fadeInDown 0.3s ease-out forwards',
               'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
             },
             keyframes: {
@@ -35,6 +50,10 @@
               },
               fadeInUp: {
                 '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeInDown: {
+                '0%': { opacity: '0', transform: 'translateY(-10px)' },
                 '100%': { opacity: '1', transform: 'translateY(0)' },
               }
             }
